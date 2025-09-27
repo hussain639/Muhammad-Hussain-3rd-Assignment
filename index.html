@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+
+            <img src="data:image/png;base64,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"
+                alt="Image not Found">
+            <ul class="nav-links">
+                <li>Home </li>
+                <li>Services </li>
+                <li>About </li>
+                <li>Contact </li>
+            </ul>
+
+
+        </nav>
+    </header>
+    <main>
+        <div class="div-position">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXFfWLm1I5DGEHpanHrrIRPv7l-k6Dy4q49g&s"
+                class="img1" alt="Image not Found">
+
+            <div>
+                <h3>Welcome to SIIG student Tasks </h3>
+                <p>
+                    SIIG provides a platform for students to manage their assignments , projects and tasks efficietly.
+                    Our services include assignents help , projct guidance , and doubt clearing sessions to ensure
+                    academic succes
+                    <br>
+                    Explore our services through the navigation bar above. Hover over "services" to see more options .
+                    Our platform is designed to be user-friendly and accessible on old devices
+
+                </p>
+            </div>
+        </div>
+        <br>
+        <div class="div-position">
+
+
+
+            <div>
+                <h3>Welcome to SIIG student Tasks </h3>
+
+                <p>
+                    SIIG provides a platform for students to manage their assignments , projects and tasks efficietly.
+                    Our services include assignents help , projct guidance , and doubt clearing sessions to ensure
+                    academic succes
+                    <br>
+                    Explore our services through the navigation bar above. Hover over "services" to see more options .
+                    Our platform is designed to be user-friendly and accessible on old devices
+
+                </p>
+            </div>
+
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXFfWLm1I5DGEHpanHrrIRPv7l-k6Dy4q49g&s"
+                class="img2" alt="Image not Found">
+
+        </div>
+        <br>
+        <div class="div-position">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXFfWLm1I5DGEHpanHrrIRPv7l-k6Dy4q49g&s"
+                class="img3" alt="Image not Found">
+
+            <div>
+                <h3>Welcome to SIIG student Tasks </h3>
+
+                <p>
+                    SIIG provides a platform for students to manage their assignments , projects and tasks efficietly.
+                    Our services include assignents help , projct guidance , and doubt clearing sessions to ensure
+                    academic succes
+                    <br>
+                    Explore our services through the navigation bar above. Hover over "services" to see more options .
+                    Our platform is designed to be user-friendly and accessible on old devices
+
+                </p>
+            </div>
+        </div>
+        <br>
+        <div class="div-position">
+
+
+            <div>
+                <h3>Welcome to SIIG student Tasks </h3>
+
+                <p>
+                    SIIG provides a platform for students to manage their assignments , projects and tasks efficietly.
+                    Our services include assignents help , projct guidance , and doubt clearing sessions to ensure
+                    academic succes
+                    <br>
+                    Explore our services through the navigation bar above. Hover over "services" to see more options .
+                    Our platform is designed to be user-friendly and accessible on old devices
+
+                </p>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXFfWLm1I5DGEHpanHrrIRPv7l-k6Dy4q49g&s"
+                class="img4" alt="Image not Found">
+        </div>
+        <br>
+        <br>
+        <h2>Upcoming Tasks</h2>
+        <br>
+        <table>
+            <thead>
+                <tr>
+                    <th class="left-up">Task </th>
+                    <th>Due Date </th>
+                    <th class="right-up">Status </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Math Assignment</td>
+                    <td>2024-06-10</td>
+                    <td>Pending</td>
+                </tr>
+                <tr>
+                    <td class="td">Science Project</td>
+                    <td class="td">2024-06-15</td>
+                    <td class="td">In progress</td>
+                </tr>
+                <tr>
+                    <td class="left-down">English Essay</td>
+                    <td>2024-06-12</td>
+                    <td class="right-down"> Completed</td>
+                </tr>
+            </tbody>
+        </table>
+        <button class="scroll-top">
+            <a href="#">
+                <svg viewbox="0 0 24 24" fill="#FFFFFF" xmlns="http://www.w3.org/2000/svg"
+                    id="Arrow Up--Streamline-Solar-Ar" height="20" width="20">
+                    <desc>
+                        Arrow Up Streamline Icon: https://streamlinehq.com
+                    </desc>
+                    <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd"
+                        d="M16.2803 11.0303C15.9874 11.3232 15.5126 11.3232 15.2197 11.0303L12.75 8.56066L12.75 17.25C12.75 17.6642 12.4142 18 12 18C11.5858 18 11.25 17.6642 11.25 17.25L11.25 8.56066L8.78033 11.0303C8.48744 11.3232 8.01256 11.3232 7.71967 11.0303C7.42678 10.7374 7.42678 10.2626 7.71967 9.96967L11.4697 6.21967C11.7626 5.92678 12.2374 5.92678 12.5303 6.21967L16.2803 9.96967C16.5732 10.2626 16.5732 10.7374 16.2803 11.0303Z"
+                        fill="#FFFFFF" />
+                </svg>
+            </a>
+        </button>
+    </main>
+    <footer>
+        &copy 2024 SIIG Student Tasks. All rights reserved.
+    </footer>
+</body>
+
+</html>
